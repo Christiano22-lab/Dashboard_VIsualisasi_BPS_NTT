@@ -1,0 +1,8 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type": "Feature", "properties": { "name": "San Francisco", "value": 30 }, "geometry": { "type": "Point", "coordinates": [-122.4194, 37.7749] } },
+    { "type": "Feature", "properties": { "name": "London", "value": 50 }, "geometry": { "type": "Point", "coordinates": [-0.1278, 51.5074] } },
+    { "type": "Feature", "properties": { "name": "Sydney", "value": 20 }, "geometry": { "type": "Point", "coordinates": [151.2093, -33.8688] } }
+  ]
+}

@@ -1,0 +1,13 @@
+# Apache configuration untuk mengatur base path
+# Jika menggunakan Apache server
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+
+    # SPA fallback: arahkan semua route non-file/non-folder ke index.html
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^ index.html [L]
+</IfModule>
+
